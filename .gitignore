@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.docx
+documents/images/
+documents/kurs-ishi.docx
+.DS_Store
+Thumbs.db
